@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Press Start 2P", system-ui, sans-serif;
+  --font-mono: "Share Tech Mono", monospace;
+}
+
+body {
+  background-color: #09090b;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Custom scrollbar for cyber aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b; 
+}
+::-webkit-scrollbar-thumb {
+  background: #d946ef; 
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #22d3ee; 
+}
+
